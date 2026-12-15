@@ -1,48 +1,83 @@
 # Casa Emblema
 
 > Agencia de Dirección Creativa con base en Monterrey, Nuevo León, México.
-> Diseña la entrada de un producto o servicio al mercado (GTM) y su
-> crecimiento una vez dentro (Growth), para PyMEs establecidas de la
-> Zona Metropolitana de Monterrey.
+> Desarrolla marcas de profesionales: negocios donde el nombre de una
+> persona es el activo comercial.
 
 ## Qué es
 
-Casa Emblema no vende producción de contenido como producto final.
-Su producto es la estrategia comercial; el contenido es el medio que la
-ejecuta. Su posicionamiento se resume en la fórmula "Content < Strategy".
+Casa Emblema no vende producción de contenido como producto final. Su
+producto es la decisión comercial que antecede a la pieza; el contenido
+es el medio que la ejecuta. Su posicionamiento se resume en la fórmula
+"Contenido < Estrategia".
 
-## Las dos líneas de servicio
+## El método
 
-- **GTM (go-to-market)** — Aplica cuando hay algo nuevo que llevar al
-  mercado: un producto, un servicio, un segmento o una plaza. Resuelve la
-  entrada: a quién se le habla, con qué mensaje, por qué canal y a qué
-  precio. Es un proyecto de alcance definido.
-- **Growth** — Aplica cuando el negocio ya opera y el objetivo es escalar
-  lo que funciona. Resuelve qué se comunica, cuándo, y qué número indica
-  si sirvió. Es un acompañamiento mensual continuo.
+Un solo método, en tres movimientos:
 
-La pregunta que distingue una de otra: *¿vas a lanzar algo nuevo, o
-quieres crecer lo que ya tienes?*
+- **Estrategia** — qué se vende y a quién, qué argumento sostiene la
+  venta y en qué orden tiene que aparecer. Define el alcance completo.
+  No se produce nada antes de esto.
+- **Ejecución** — la pieza, hecha contra esa decisión. Dirección,
+  producción y entrega: video, fotografía, diseño, sitio.
+- **Medición** — qué movió el número y qué no. No vistas: conversaciones
+  iniciadas, solicitudes recibidas, citas agendadas.
 
-## Método
+## Las dos trayectorias de contratación
 
-Estrategia, ejecución y medición en un mismo alcance. La diferencia
-declarada frente a una consultoría tradicional es que Casa Emblema
-también produce lo que ejecuta el plan, y cierra el mes con el número
-que indica si la decisión fue correcta.
+El método es el mismo en las dos. Lo que cambia es por dónde entra.
+
+- **Entrada al mercado (GTM)** — hay algo nuevo que llevar al mercado:
+  un servicio, una línea, una plaza, o el propio nombre del profesional
+  si nunca ha operado como marca. Alcance cerrado, con fecha de inicio
+  y de fin.
+- **Crecimiento (Growth)** — el negocio ya opera y el objetivo es
+  escalar lo que funciona. Dirección mensual, producción, pauta y
+  lectura de resultados. Relación mensual, sin plazo forzoso.
+
+## Las herramientas
+
+Dentro de cualquiera de las dos trayectorias se aplican las herramientas
+que la estrategia pida: sitio web y su posicionamiento en buscadores,
+identidad visual aplicada, producción audiovisual, pauta y medición.
+Cuáles se usan, y en qué orden, lo define la estrategia al inicio.
+
+## Para quién
+
+Negocios donde el nombre de una persona es el activo comercial: si esa
+persona deja de aparecer, la demanda baja. En común tienen que el
+servicio es de ticket medio o alto, que el cliente elige por confianza
+antes que por precio, y que su canal principal ya es digital aunque la
+venta se cierre en persona.
+
+No trabaja con quien busca volumen de publicaciones, ni con quien quiere
+un proveedor que ejecute sin opinar. No toma dos marcas que compiten
+entre sí en la misma plaza.
 
 ## Equipo
 
-- **José Ignacio** — Director Comercial. Ingeniero Biomédico con seis
-  años de venta clínica en dispositivos médicos y terapias de alta
-  especialidad (Boston Scientific, Baxter/Vantive).
-- **Edna Valeria** — Directora Creativa. Licenciada en Relaciones
-  Internacionales, técnica en diseño gráfico, con especialidad en
-  producción audiovisual y motion.
+- **Edna Valeria** — Licenciada en Relaciones Internacionales, con
+  formación en diseño gráfico y especialidad en producción audiovisual
+  y motion.
+- **José Ignacio** — Ingeniero biomédico. Desde 2020 en el segmento
+  comercial de dispositivos médicos y terapias de alta especialidad.
+
+## Condiciones de trabajo
+
+- La pauta publicitaria la paga el cliente directo a la plataforma, con
+  su propia cuenta. La cuenta y su historial quedan a nombre del cliente.
+- El dominio se registra a nombre del cliente y el sitio vive donde el
+  cliente decida.
+- El trabajo es remoto salvo la producción, que se agenda en sitio.
+
+## Páginas
+
+- [Inicio](https://emblema.casa/) — la declaración y el formulario de contacto.
+- [Estructura](https://emblema.casa/estructura/) — el método, para quién
+  es, las dos trayectorias, el equipo y las preguntas frecuentes.
 
 ## Contacto
 
-- Sitio: https://emblema.casa/
 - Correo: hola@emblema.casa
 - Instagram: https://instagram.com/casa_emblema
 - Ubicación: Monterrey, Nuevo León, México

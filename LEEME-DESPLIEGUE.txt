@@ -1,0 +1,89 @@
+EMBLEMA.CASA — PAQUETE DE DESPLIEGUE
+14 de diciembre de 2026
+
+
+CÓMO SE SUBE
+Esto reemplaza el contenido actual del repositorio de GitHub Pages.
+La estructura de carpetas importa: estructura/index.html es lo que hace
+que la dirección sea emblema.casa/estructura/ y no .../estructura.html
+
+  index.html               portada
+  estructura/index.html    segunda página
+  privacidad/index.html    aviso de privacidad
+  404.html
+  robots.txt
+  sitemap.xml
+  llms.txt
+  site.webmanifest
+  favicon.ico
+  apple-touch-icon.png
+  icon-192.png
+  icon-512.png
+  og.jpg                   ← VENCIDA, ver abajo
+
+
+QUÉ CAMBIÓ EN ESTA ENTREGA
+
+Formulario conectado. Antes mostraba "Recibido" y tiraba los datos.
+Ahora envía de verdad a Web3Forms y las solicitudes llegan a
+hola@emblema.casa. Si el envío falla, en lugar de un éxito falso
+aparece el correo directo para que el prospecto no se pierda.
+Trae trampa para bots (campo oculto botcheck).
+
+La access key va visible en el HTML. Es pública por diseño: lo único
+que permite es mandar un correo a la dirección que registraste.
+
+URLs con diagonal final. /estructura/ en el canonical, en el sitemap,
+en el enlace de la portada y en el pie. Si una sola dijera /estructura
+sin diagonal, Google podría tratarlas como dos páginas distintas con
+el mismo contenido.
+
+Contraste corregido. El gris #878E95 que usaban las etiquetas, el pie
+y la nota del formulario medía 3.03:1 sobre papel; el mínimo AA para
+texto pequeño es 4.5:1. Ahora es #5A6168, que mide 5.74:1.
+Los placeholders quedaron en #767D85 (3.81:1), a propósito: si se
+oscurecen más parecen campos ya llenos, y cada campo tiene su propia
+etiqueta visible, así que el placeholder no carga información.
+
+Datos estructurados. JSON-LD en las dos páginas, con los mismos
+identificadores de nodo (#organizacion, #sitio) para que se lean como
+un solo sitio. La segunda página incluye FAQPage con las ocho
+preguntas, que es lo único de todo el sitio que un motor puede citar
+literalmente.
+
+Fórmula en español. El JSON-LD decía "Content < Strategy".
+Ahora dice "Contenido < Estrategia".
+
+llms.txt reescrito. Decía PyMEs, GTM/Growth como líneas de servicio y
+la fórmula en inglés. Ahora refleja el método, las dos trayectorias,
+las herramientas y las condiciones de trabajo.
+
+
+LO QUE SIGUE PENDIENTE
+
+Tipografías auto-hospedadas. Hoy vienen de Google Fonts, lo que suma
+dos conexiones externas antes de que se dibuje el texto y transmite la
+IP del visitante a Google. Al auto-hospedarlas desaparece esa
+transferencia y el aviso de privacidad se acorta.
+
+Search Console. Después de subir: volver a enviar el sitemap y pedir
+indexación de emblema.casa/estructura/
+
+
+PRUEBA DESPUÉS DE SUBIR, EN ESTE ORDEN
+
+1. emblema.casa/estructura/ carga
+2. El botón "Cómo trabajamos" de la portada lleva ahí
+3. El botón "Escribir a Casa Emblema" de /estructura/ cae en el
+   formulario, no arriba de la portada
+4. Enviar el formulario con datos reales y confirmar que llega el
+   correo. Revisar spam la primera vez.
+5. Enviar el formulario sin WhatsApp ni correo: debe pedir uno de los
+   dos y no enviarse.
+6. Enviar sin marcar la casilla del aviso: debe bloquear el envío y
+   resaltar la casilla.
+7. Confirmar que el correo que te llega incluye el campo
+   "consentimiento" con fecha, hora y zona horaria. Ese campo es tu
+   constancia: guarda esos correos.
+8. emblema.casa/privacidad/ carga y los enlaces del pie de las tres
+   páginas funcionan.
