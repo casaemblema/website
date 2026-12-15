@@ -181,6 +181,8 @@ h2{font-family:var(--serif);font-weight:400;margin:0;
 .s2 .sub{margin:26px 0 0;color:var(--tinta-2);max-width:48ch}
 
 form{margin-top:48px;display:grid;gap:30px;max-width:720px}
+form[hidden]{display:none}   /* gana al display:grid de arriba */
+.ok[hidden]{display:none}
 .f label{display:block;font-size:10.5px;font-weight:500;letter-spacing:.15em;
   text-transform:uppercase;color:var(--tinta);margin-bottom:9px}
 .f label span{color:var(--acc-l)}
@@ -454,7 +456,10 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 56px}
     })
     .then(function(r){ return r.json().catch(function(){ return {success:r.ok}; }); })
     .then(function(j){
-      if(j && j.success){ f.hidden=true; ok.hidden=false; ok.focus && ok.focus(); }
+      if(j && j.success){
+        btn.removeAttribute('aria-busy'); btn.disabled=false; btn.textContent=antes;
+        f.hidden=true; ok.hidden=false;
+      }
       else { throw new Error('rechazado'); }
     })
     .catch(function(){
