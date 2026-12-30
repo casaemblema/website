@@ -1,6 +1,6 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="canonical" href="https://emblema.casa/estructura/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Casa Emblema"><meta property="og:url" content="https://emblema.casa/estructura/"><meta property="og:title" content="Estructura — Casa Emblema"><meta property="og:description" content="Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las dos trayectorias de contratación con las herramientas que se aplican dentro de ellas, y las preguntas que un prospecto hace antes de escribir."><meta property="og:image" content="https://emblema.casa/og.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><title>Estructura — Casa Emblema</title>
-<meta name="description" content="Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las dos trayectorias de contratación y las herramientas de producción audiovisual.">
-<meta name="claude:search" content="Segunda página del sitio de Casa Emblema, dirección creativa y producción audiovisual en Monterrey. Explica el método en tres movimientos —estrategia, ejecución y medición—, para quién es el servicio, las dos trayectorias de contratación, el equipo y las preguntas frecuentes de una producción. Abre con una banda oscura y pasa a una capa de papel. Estilo de estudio audiovisual, tipográfico y sobrio.">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="canonical" href="https://emblema.casa/estructura/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Casa Emblema"><meta property="og:url" content="https://emblema.casa/estructura/"><meta property="og:title" content="Estructura — Casa Emblema"><meta property="og:description" content="Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las tres trayectorias de contratación con las herramientas que se aplican dentro de ellas, y las preguntas que un prospecto hace antes de escribir."><meta property="og:image" content="https://emblema.casa/og.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><title>Estructura — Casa Emblema</title>
+<meta name="description" content="Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las tres trayectorias de contratación y las herramientas de producción audiovisual.">
+<meta name="claude:search" content="Segunda página del sitio de Casa Emblema, dirección creativa y producción audiovisual en Monterrey. Explica el método en tres movimientos —estrategia, ejecución y medición—, para quién es el servicio, las tres trayectorias de contratación, el equipo y las preguntas frecuentes de una producción. Abre con una banda oscura y pasa a una capa de papel. Estilo de estudio audiovisual, tipográfico y sobrio.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,6 +105,11 @@ h2{font-family:var(--serif);font-weight:400;margin:0;
 .ruta p{margin:18px 0 0;color:var(--tinta-2)}
 .ruta .mod{margin-top:auto;padding-top:26px;
   font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta)}
+.ruta.ancha{grid-column:1/-1}
+.ruta.ancha>p{max-width:66ch}
+.vias{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,3.2vw,40px) clamp(40px,6.4vw,81px);margin-top:30px}
+.via h4{margin:0;font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2;color:var(--tinta)}
+.via p{margin-top:10px}
 .ruta .mod span{display:block;padding-top:15px;border-top:1px solid var(--filete-l)}
 .herr{margin-top:clamp(34px,4.4vh,50px);display:grid;
   grid-template-columns:182px minmax(0,600px);gap:18px clamp(24px,3.6vw,56px);align-items:start}
@@ -149,7 +154,7 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
 @media (max-width:900px){
   .enc{grid-template-columns:1fr;gap:16px}
   .tit,.cuerpo,.ancho{grid-column:1}
-  .rutas{grid-template-columns:1fr}
+  .rutas,.vias{grid-template-columns:1fr}
   .inv,.herr{grid-template-columns:1fr;gap:18px}
   .inv h3,.inv p,.herr h3,.herr p{grid-column:1}
   .herr h3{padding-top:0}
@@ -236,60 +241,78 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
           <h2>Trayectorias</h2>
         </div>
         <div class="cuerpo">
-          <p class="fuerte">El método es uno. Lo que cambia es por dónde entra.</p>
-          <p>¿Hay algo nuevo que mostrar, o hay que sostener lo que ya está operando? La respuesta define el ritmo del trabajo y la forma de contratarlo. Los tres movimientos son los mismos en las dos.</p>
+          <p class="fuerte">El método es uno. Lo que cambia es el momento en que llegas.</p>
+          <p>¿Hay que hacer crecer lo que ya opera, vender algo antes de una fecha o llevar algo nuevo al mercado? La respuesta define el ritmo del trabajo y la forma de contratarlo. Los tres movimientos son los mismos en las tres.</p>
         </div>
         <div class="ancho">
           <div class="rutas">
             <div class="ruta">
-              <h3>GTM</h3>
-              <div class="k">Lanzamiento</div>
-              <p>Hay algo nuevo que mostrar: un servicio, una línea, una plaza, o tu propio nombre si nunca ha operado como marca.</p>
-              <p>El trabajo es definir cómo entra y producir las piezas que ejecutan esa entrada: la pieza de lanzamiento, el sitio donde aterriza, la secuencia que la sostiene.</p>
-              <div class="mod"><span>Alcance cerrado · fecha de inicio y de fin</span></div>
-            </div>
-            <div class="ruta">
               <h3>GROWTH</h3>
               <div class="k">Crecimiento</div>
-              <p>Ya opera, y hay que sostenerlo con material nuevo que no baje el nivel.</p>
-              <p>Producción continua con dirección mensual: piezas, pauta y lectura de resultados. Cada mes se decide qué se sostiene, qué se corta y qué se prueba.</p>
+              <p>Ya opera, y hace falta que más gente lo conozca, confíe y escriba.</p>
+              <p>Dirección y producción mensual. Cada mes se decide qué se sostiene, qué se corta y qué se prueba, según dónde se detiene tu público.</p>
               <div class="mod"><span>Relación mensual · sin plazo forzoso</span></div>
+            </div>
+            <div class="ruta">
+              <h3>SPRINT</h3>
+              <div class="k">Venta</div>
+              <p>Una oferta, una fecha, 30 días para venderla.</p>
+              <p>El argumento de venta, el video que lo explica, los anuncios que lo llevan a tu público y, si hace falta, la página donde aterrizan. La campaña se revisa y se corrige mientras corre.</p>
+              <div class="mod"><span>Campaña de 30 días · inicio y fin</span></div>
+            </div>
+            <div class="ruta ancha">
+              <h3>GTM</h3>
+              <div class="k">Lanzamiento</div>
+              <p>Vas a llevar algo nuevo al mercado y necesitas un plan antes de invertir en difundirlo.</p>
+              <p>Primero el plan: a quién se le habla, con qué argumento, a qué precio y por qué canal. Después, la ejecución. Según tu punto de partida, entra por una de dos vías.</p>
+              <div class="vias">
+                <div class="via">
+                  <h4>Deploy</h4>
+                  <p>Tu negocio ya opera y sumas algo nuevo: un servicio, una línea, un procedimiento. Un mes de ejecución ante la audiencia que ya tienes.</p>
+                </div>
+                <div class="via">
+                  <h4>Launch</h4>
+                  <p>Entras desde cero: una marca, un espacio, una plaza, o tu propio nombre si nunca ha operado como marca. Pieza de lanzamiento, página y campaña, con seguimiento semanal.</p>
+                </div>
+              </div>
+              <div class="mod"><span>Alcance cerrado · fecha de inicio y de fin</span></div>
             </div>
           </div>
           <div class="herr">
             <h3>Las herramientas</h3>
-            <p>Dentro de cualquiera de las dos entra lo que el proyecto pida: dirección y producción audiovisual —de una pieza de lanzamiento a un documental de marca—, sitio web y su posicionamiento, identidad visual aplicada, pauta y medición.</p>
+            <p>Según la trayectoria entra lo que el proyecto pida: guion, dirección y producción audiovisual —de un video vertical a una pieza cinemática—, landing, campañas y medición.</p>
             <p>Cuáles se usan, y en qué orden, se define al inicio y se ajusta cuando los números lo piden.</p>
           </div>
-          <p class="tras">Si no sabes cuál necesitas, esa es exactamente la primera conversación. Hay proyectos que empiezan en GTM y continúan en Growth cuando el lanzamiento ya funcionó; se decide con los resultados a la vista.</p>
+          <p class="tras">Si no sabes cuál necesitas, esa es exactamente la primera conversación. También se combinan: un negocio en Growth puede dedicar un mes a un Sprint, y un lanzamiento puede continuar en Growth cuando ya funcionó.</p>
         </div>
       </div>
     </section>
 
     <!-- 04 -->
-<section class="blo">
-  <div class="enc">
-    <div class="tit">
-      <div class="num">04</div>
-      <h2>El equipo</h2>
-    </div>
-    <div class="cuerpo">
-      <p class="fuerte">Equipo chico, por decisión.</p>
-    </div>
-    <div class="ancho">
-      <div class="gente">
-        <div class="quien">
-          <h3>Criterio comercial</h3>
-          <p>Formación en venta de ciclo largo, donde quien decide no es quien usa y nadie firma por una buena presentación. De ahí viene la forma en que se arma una estrategia, en cualquier industria: primero el argumento, después la pieza.</p>
+    <section class="blo">
+      <div class="enc">
+        <div class="tit">
+          <div class="num">04</div>
+          <h2>El equipo</h2>
         </div>
-        <div class="quien">
-          <h3>Criterio audiovisual</h3>
-          <p>Formación en dirección de arte, producción y motion. Traduce una decisión comercial en una pieza que genera impacto, sin que el argumento se pierda en el trayecto ni la forma se imponga al fondo.</p>
+        <div class="cuerpo">
+          <p class="fuerte">Equipo chico, por decisión.</p>
+        </div>
+        <div class="ancho">
+          <div class="gente">
+            <div class="quien">
+              <h3>Criterio comercial</h3>
+              <p>Formación en venta de ciclo largo, donde quien decide no es quien usa y nadie firma por una buena presentación. De ahí viene la forma en que se arma una estrategia, en cualquier industria: primero el argumento, después la pieza.</p>
+            </div>
+            <div class="quien">
+              <h3>Criterio audiovisual</h3>
+              <p>Formación en dirección de arte, producción y motion. Traduce una decisión comercial en una pieza que genera impacto, sin que el argumento se pierda en el trayecto ni la forma se imponga al fondo.</p>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
+
     <!-- 05 -->
     <section class="blo">
       <div class="enc">
@@ -300,12 +323,16 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
         <div class="cuerpo">
           <div class="faq">
             <div class="q">
-              <h3>¿Cuánto tarda una producción?</h3>
-              <p>De la primera conversación al material entregado, entre tres y seis semanas según el alcance: la estrategia y el guion toman más tiempo del que la gente espera, el rodaje menos. El resultado comercial sigue después el ritmo de tu ciclo de venta, no el de la producción.</p>
+              <h3>¿Cuánto cuesta?</h3>
+              <p>Depende de la trayectoria y del alcance. Primero entendemos tu negocio y después te enviamos una propuesta con el costo exacto.</p>
+            </div>
+            <div class="q">
+              <h3>¿Cuánto tarda?</h3>
+              <p>Depende de la trayectoria. Un Sprint se prepara unas tres semanas antes de la fecha de venta; un GTM toma entre siete y nueve semanas, del plan al cierre de la ejecución; Growth se entrega mes a mes. La estrategia y el guion toman más tiempo del que la gente espera, el rodaje menos.</p>
             </div>
             <div class="q">
               <h3>¿De quién es el material?</h3>
-              <p>Tuyo. Las piezas terminadas y el material en bruto quedan a tu nombre, y te los entregamos al cerrar el proyecto. Lo usas donde quieras, el tiempo que quieras, con o sin nosotros.</p>
+              <p>Las piezas terminadas son tuyas: las usas donde quieras, el tiempo que quieras, con o sin nosotros. El material en bruto no forma parte de la entrega.</p>
             </div>
             <div class="q">
               <h3>¿Cuántas rondas de revisión hay?</h3>
@@ -317,11 +344,11 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
             </div>
             <div class="q">
               <h3>¿Quién paga la pauta?</h3>
-              <p>Tú, directo a la plataforma, con tu cuenta y tu método de pago. Nosotros operamos la campaña desde tu cuenta, con los accesos que nos des. La cuenta, el historial y el método de pago quedan a tu nombre.</p>
+              <p>Tú, directo a la plataforma, con tu cuenta y tu método de pago. En Sprint y GTM Launch podemos operar la campaña desde tu cuenta, con los accesos que nos des. En Growth y GTM Deploy, la pauta la decides y la manejas tú.</p>
             </div>
             <div class="q">
               <h3>¿Trabajan con mi equipo actual o lo reemplazan?</h3>
-              <p>Con él. Si ya tienes quien produzca, nosotros dirigimos y ellos ejecutan. Si todavía no hay equipo, producimos nosotros y esa parte se cotiza aparte.</p>
+              <p>Con él. Antes de empezar se define qué hace cada quien: producimos nosotros y nos coordinamos con quien ya lleva tus redes, tu diseño o tus campañas.</p>
             </div>
             <div class="q">
               <h3>¿Tienen casos que pueda ver?</h3>
@@ -329,7 +356,7 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
             </div>
             <div class="q">
               <h3>¿Qué pasa si quiero terminar?</h3>
-              <p>La trayectoria de crecimiento es mes a mes: avisas y el mes en curso cierra. Te quedan los accesos, los archivos y todo lo producido. La de entrada al mercado tiene alcance cerrado y se liquida por lo entregado hasta la fecha de corte.</p>
+              <p>Growth no tiene plazo forzoso: avisas con 15 días de anticipación y el mes en curso cierra. Sprint y GTM tienen alcance cerrado. En un GTM, si el plan concluye que no conviene seguir, el proyecto se detiene ahí y la siguiente etapa no se cobra.</p>
             </div>
             <div class="q">
               <h3>¿Atienden fuera de Monterrey?</h3>
@@ -458,7 +485,7 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
       "@id": "https://emblema.casa/estructura/#webpage",
       "url": "https://emblema.casa/estructura/",
       "name": "Estructura — Casa Emblema",
-      "description": "Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las dos trayectorias de contratación, las herramientas de producción audiovisual y las preguntas que un cliente hace antes de escribir.",
+      "description": "Cómo trabaja Casa Emblema: el método en tres movimientos, para quién es, las tres trayectorias de contratación, las herramientas de producción audiovisual y las preguntas que un cliente hace antes de escribir.",
       "inLanguage": "es-MX",
       "isPartOf": {
         "@id": "https://emblema.casa/#sitio"
@@ -497,50 +524,58 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "¿Cuánto tarda una producción?",
+          "name": "¿Cuánto cuesta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "De la primera conversación al material entregado, entre tres y seis semanas según el alcance. La estrategia y el guion toman más tiempo del que la gente espera; el rodaje, menos. El resultado comercial sigue después el ritmo del ciclo de venta del cliente."
+            "text": "Depende de la trayectoria y del alcance. Primero entendemos tu negocio y después te enviamos una propuesta con el costo exacto."
           }
         },
         {
           "@type": "Question",
-          "name": "¿De quién es el material grabado?",
+          "name": "¿Cuánto tarda?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Del cliente. Las piezas terminadas y el material en bruto quedan a su nombre y se entregan al cerrar el proyecto."
+            "text": "Depende de la trayectoria. Un Sprint se prepara unas tres semanas antes de la fecha de venta; un GTM toma entre siete y nueve semanas, del plan al cierre de la ejecución; Growth se entrega mes a mes. La estrategia y el guion toman más tiempo del que la gente espera, el rodaje menos."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Cuántas rondas de revisión incluye una pieza?",
+          "name": "¿De quién es el material?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dos por pieza, incluidas en el alcance. Van sobre el montaje, no sobre la idea: lo que se graba se acuerda antes del rodaje, y cambiar la idea después implica volver a grabar, lo que se cotiza aparte."
+            "text": "Las piezas terminadas son tuyas: las usas donde quieras, el tiempo que quieras, con o sin nosotros. El material en bruto no forma parte de la entrega."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Hay que salir en cámara?",
+          "name": "¿Cuántas rondas de revisión hay?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende de qué tan ligado esté el negocio al nombre de la persona; en la mayoría de los casos sí, al menos en parte. Si el cliente prefiere mantenerse fuera de cuadro, se trabaja con el espacio, el proceso, el equipo y material gráfico."
+            "text": "Dos por pieza, incluidas en el alcance. Van sobre el montaje, no sobre la idea: lo que se va a grabar se acuerda antes del rodaje, porque cambiar la idea después implica volver a grabar y eso se cotiza aparte."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Quién paga la pauta publicitaria?",
+          "name": "¿Tengo que salir en cámara?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "El cliente, directo a la plataforma, con su cuenta y su método de pago. Casa Emblema opera la campaña desde esa cuenta. La cuenta, el historial y el método de pago quedan a nombre del cliente."
+            "text": "Depende de qué tan ligado esté tu negocio a tu nombre; en la mayoría de los casos sí, al menos en parte. Si prefieres mantenerte fuera de cuadro, se trabaja con otros recursos —el espacio, el proceso, tu equipo, material gráfico— y ajustamos las expectativas desde el inicio."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Trabajan con el equipo actual del cliente o lo reemplazan?",
+          "name": "¿Quién paga la pauta?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Con él. Si el cliente ya tiene quien produzca, Casa Emblema dirige y ellos ejecutan. Si no hay equipo, Casa Emblema produce y esa parte se cotiza aparte."
+            "text": "Tú, directo a la plataforma, con tu cuenta y tu método de pago. En Sprint y GTM Launch podemos operar la campaña desde tu cuenta, con los accesos que nos des. En Growth y GTM Deploy, la pauta la decides y la manejas tú."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trabajan con mi equipo actual o lo reemplazan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con él. Antes de empezar se define qué hace cada quien: producimos nosotros y nos coordinamos con quien ya lleva tus redes, tu diseño o tus campañas."
           }
         },
         {
@@ -548,15 +583,15 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
           "name": "¿Tienen casos que pueda ver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Casa Emblema maneja el material de sus clientes como privado. Pide su permiso antes de mostrar piezas o números, y da referencias en la conversación."
+            "text": "Manejamos el material de nuestros clientes como privado. Trabajamos con cuentas activas y pedimos su permiso antes de mostrar piezas o números. En la conversación damos referencias y, cuando hay autorización, el caso completo."
           }
         },
         {
           "@type": "Question",
-          "name": "¿Qué pasa si el cliente quiere terminar?",
+          "name": "¿Qué pasa si quiero terminar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La trayectoria de crecimiento es mes a mes: el cliente avisa y el mes en curso cierra, conservando accesos, archivos y todo lo producido. La de entrada al mercado tiene alcance cerrado y se liquida por lo entregado hasta la fecha de corte."
+            "text": "Growth no tiene plazo forzoso: avisas con 15 días de anticipación y el mes en curso cierra. Sprint y GTM tienen alcance cerrado. En un GTM, si el plan concluye que no conviene seguir, el proyecto se detiene ahí y la siguiente etapa no se cobra."
           }
         },
         {
@@ -564,7 +599,7 @@ footer{border-top:1px solid var(--tinta);padding-block:24px 84px}
           "name": "¿Atienden fuera de Monterrey?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Casa Emblema opera desde Monterrey, N.L. La estrategia y la postproducción se trabajan en remoto; el rodaje se agenda en sitio, con fechas por bloque y viáticos dentro del presupuesto."
+            "text": "Sí. Operamos desde Monterrey, donde está la mayoría de nuestros clientes. La estrategia y la post se trabajan en remoto; el rodaje se agenda en sitio, se coordinan fechas por bloque y los viáticos entran en el presupuesto."
           }
         }
       ]

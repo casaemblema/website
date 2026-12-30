@@ -51,20 +51,42 @@ body{margin:0;background:var(--osc);color:var(--txt);
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "ProfessionalService"],
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
       "@id": "https://emblema.casa/#organizacion",
       "name": "Casa Emblema",
       "url": "https://emblema.casa/",
-      "logo": { "@type": "ImageObject", "url": "https://emblema.casa/icon-512.png", "width": 512, "height": 512 },
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://emblema.casa/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
       "image": "https://emblema.casa/og.jpg",
       "email": "hola@emblema.casa",
       "slogan": "Contenido < Estrategia",
-      "description": "Dirección creativa y producción audiovisual en Monterrey, N.L. El método es estrategia, ejecución y medición, con dos trayectorias de contratación: entrada al mercado y crecimiento.",
-      "address": { "@type": "PostalAddress", "addressLocality": "Monterrey", "addressRegion": "Nuevo León", "addressCountry": "MX" },
+      "description": "Dirección creativa y producción audiovisual en Monterrey, N.L. El método es estrategia, ejecución y medición, con tres trayectorias de contratación: Growth, Sprint y GTM.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Monterrey",
+        "addressRegion": "Nuevo León",
+        "addressCountry": "MX"
+      },
       "areaServed": [
-        { "@type": "City", "name": "Monterrey" },
-        { "@type": "State", "name": "Nuevo León" },
-        { "@type": "Country", "name": "México" }
+        {
+          "@type": "City",
+          "name": "Monterrey"
+        },
+        {
+          "@type": "State",
+          "name": "Nuevo León"
+        },
+        {
+          "@type": "Country",
+          "name": "México"
+        }
       ],
       "knowsAbout": [
         "Dirección creativa",
@@ -76,8 +98,9 @@ body{margin:0;background:var(--osc);color:var(--txt);
         "Publicidad digital",
         "Producción audiovisual"
       ],
-
-      "sameAs": ["https://instagram.com/casa_emblema"],
+      "sameAs": [
+        "https://instagram.com/casa_emblema"
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Trayectorias",
@@ -86,18 +109,27 @@ body{margin:0;background:var(--osc);color:var(--txt);
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "GTM — Lanzamiento",
-              "serviceType": "Estrategia go-to-market",
-              "description": "Define cómo entra al mercado algo nuevo: a quién se le habla primero, con qué argumento, en qué canal y en qué orden, y produce las piezas que ejecutan esa entrada. Alcance cerrado, con fecha de inicio y de fin."
+              "name": "Growth — Crecimiento",
+              "serviceType": "Growth marketing",
+              "description": "Ya opera, y hace falta que más gente lo conozca, confíe y escriba. Dirección y producción mensual. Cada mes se decide qué se sostiene, qué se corta y qué se prueba, según dónde se detiene tu público. Relación mensual · sin plazo forzoso."
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Growth — Crecimiento",
-              "serviceType": "Growth marketing",
-              "description": "Escala lo que ya funciona en un negocio en operación: dirección mensual, producción, pauta y lectura de resultados. Relación mensual, sin plazo forzoso."
+              "name": "Sprint — Venta",
+              "serviceType": "Campaña de venta de 30 días",
+              "description": "Una oferta, una fecha, 30 días para venderla. El argumento de venta, el video que lo explica, los anuncios que lo llevan a tu público y, si hace falta, la página donde aterrizan. La campaña se revisa y se corrige mientras corre. Campaña de 30 días · inicio y fin."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "GTM — Lanzamiento",
+              "serviceType": "Estrategia go-to-market",
+              "description": "Vas a llevar algo nuevo al mercado y necesitas un plan antes de invertir en difundirlo. Primero el plan: a quién se le habla, con qué argumento, a qué precio y por qué canal. Después, la ejecución. Según tu punto de partida, entra por una de dos vías. Deploy: Tu negocio ya opera y sumas algo nuevo: un servicio, una línea, un procedimiento. Un mes de ejecución ante la audiencia que ya tienes. Launch: Entras desde cero: una marca, un espacio, una plaza, o tu propio nombre si nunca ha operado como marca. Pieza de lanzamiento, página y campaña, con seguimiento semanal. Alcance cerrado · fecha de inicio y de fin."
             }
           }
         ]
@@ -109,15 +141,21 @@ body{margin:0;background:var(--osc);color:var(--txt);
       "url": "https://emblema.casa/",
       "name": "Casa Emblema",
       "inLanguage": "es-MX",
-      "publisher": { "@id": "https://emblema.casa/#organizacion" }
+      "publisher": {
+        "@id": "https://emblema.casa/#organizacion"
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://emblema.casa/#pagina",
       "url": "https://emblema.casa/",
       "name": "Casa Emblema — Dirección creativa y producción audiovisual",
-      "isPartOf": { "@id": "https://emblema.casa/#sitio" },
-      "about": { "@id": "https://emblema.casa/#organizacion" },
+      "isPartOf": {
+        "@id": "https://emblema.casa/#sitio"
+      },
+      "about": {
+        "@id": "https://emblema.casa/#organizacion"
+      },
       "inLanguage": "es-MX",
       "primaryImageOfPage": "https://emblema.casa/og.jpg",
       "significantLink": "https://emblema.casa/estructura/"

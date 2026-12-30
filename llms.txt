@@ -23,25 +23,29 @@ Un solo método, en tres movimientos:
 - **Medición** — qué movió el número y qué no. No vistas: conversaciones
   iniciadas, solicitudes recibidas, citas agendadas.
 
-## Las dos trayectorias de contratación
+## Las tres trayectorias de contratación
 
-El método es el mismo en las dos. Lo que cambia es por dónde entra.
+El método es el mismo en las tres. Lo que cambia es el momento en que
+llega el cliente.
 
-- **GTM — Lanzamiento** — hay algo nuevo que llevar al mercado:
-  un servicio, una línea, una plaza, o el propio nombre del profesional
-  si nunca ha operado como marca. Alcance cerrado, con fecha de inicio
-  y de fin.
-- **Growth — Crecimiento** — el negocio ya opera y el objetivo es
-  escalar lo que funciona. Dirección mensual, producción, pauta y
-  lectura de resultados. Relación mensual, sin plazo forzoso.
+- **Growth — Crecimiento** — Ya opera, y hace falta que más gente lo conozca, confíe y escriba. Dirección y producción mensual. Cada mes se decide qué se sostiene, qué se corta y qué se prueba, según dónde se detiene tu público.
+  Relación mensual · sin plazo forzoso.
+- **Sprint — Venta** — Una oferta, una fecha, 30 días para venderla. El argumento de venta, el video que lo explica, los anuncios que lo llevan a tu público y, si hace falta, la página donde aterrizan. La campaña se revisa y se corrige mientras corre.
+  Campaña de 30 días · inicio y fin.
+- **GTM — Lanzamiento** — Vas a llevar algo nuevo al mercado y necesitas un plan antes de invertir en difundirlo. Primero el plan: a quién se le habla, con qué argumento, a qué precio y por qué canal. Después, la ejecución. Según tu punto de partida, entra por una de dos vías.
+  - **GTM Deploy** — Tu negocio ya opera y sumas algo nuevo: un servicio, una línea, un procedimiento. Un mes de ejecución ante la audiencia que ya tienes.
+  - **GTM Launch** — Entras desde cero: una marca, un espacio, una plaza, o tu propio nombre si nunca ha operado como marca. Pieza de lanzamiento, página y campaña, con seguimiento semanal.
+  Alcance cerrado · fecha de inicio y de fin.
+
+Se combinan: un negocio en Growth puede dedicar un mes a un Sprint, y un
+lanzamiento puede continuar en Growth cuando ya funcionó.
 
 ## Las herramientas
 
-Dentro de cualquiera de las dos trayectorias entra lo que el proyecto
-pida: dirección y producción audiovisual —de una pieza de lanzamiento a
-un documental de marca—, sitio web y su posicionamiento, identidad
-visual aplicada, pauta y medición. Cuáles se usan, y en qué orden, se
-define al inicio.
+Según la trayectoria entra lo que el proyecto pida: guion, dirección y
+producción audiovisual —de un video vertical a una pieza cinemática—,
+landing, campañas y medición. Cuáles se usan, y en qué orden, se define
+al inicio.
 
 ## Para quién
 
@@ -65,6 +69,10 @@ Equipo chico, por decisión.
 
 ## Condiciones de trabajo
 
+- El costo se comparte en una propuesta, después de entender el negocio.
+- Growth no tiene plazo forzoso; se avisa con 15 días para pausar.
+- Las piezas terminadas son del cliente. El material en bruto no forma
+  parte de la entrega.
 - La pauta publicitaria la paga el cliente directo a la plataforma, con
   su propia cuenta. La cuenta y su historial quedan a nombre del cliente.
 - El dominio se registra a nombre del cliente y el sitio vive donde el
@@ -75,7 +83,7 @@ Equipo chico, por decisión.
 
 - [Inicio](https://emblema.casa/) — la declaración y el formulario de contacto.
 - [Estructura](https://emblema.casa/estructura/) — el método, para quién
-  es, las dos trayectorias, el equipo y las preguntas frecuentes.
+  es, las tres trayectorias, el equipo y las preguntas frecuentes.
 
 ## Contacto
 
